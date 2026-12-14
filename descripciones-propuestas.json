@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cmrp11vdp0007l804ccsoe4xb",
+    "name": "CARTOGRAMA DE CONTINUIDAD",
+    "description": "Cartograma nacional de la continuidad del servicio de agua potable: cada cuadro agrupa los sectores de una empresa prestadora, su tamaño refleja el número de conexiones y su color el nivel de continuidad. Al seleccionarlo muestra departamento, EPS, conexiones, continuidad (h/d), presión y sectores incluidos. Filtro por departamento.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS. La cobertura es nacional, no solo SEDAPAL; el tema registrado ('Calidad del agua') y la etiqueta SEDAPAL no corresponden: sugerir tema 'Continuidad'."
+  },
+  {
+    "id": "cmkh75lue000gl504og0t8c9q",
+    "name": "Carpetas ODS",
+    "description": "Carpetas informativas por Oficina Desconcentrada (ODS) de la SUNASS: acceso al agua, saneamiento y agua segura por departamento (ENAPRES, 2017-2024); indicadores de las empresas prestadoras (Benchmarking 2024); reclamos en primera instancia y apelaciones ante el TRASS; y acciones de la SUNASS (orientaciones, fiscalizaciones y sanciones).",
+    "confianza": "alta",
+    "nota": "Verificado en el Power BI (5 páginas). ODS = Oficinas Desconcentradas de Servicios, no Objetivos de Desarrollo Sostenible."
+  },
+  {
+    "id": "cmkh6y0410004l504jju4qbtk",
+    "name": "DASHBOARD DE PULSO DE ALERTAS DE PRENSA",
+    "description": "Seguimiento de noticias sobre los servicios de saneamiento con análisis de sentimiento: noticias por tipo de problema (aniegos y emergencias, desabastecimiento y cortes, inversiones, gestión de la EPS, calidad, tarifas, protestas), actores mencionados, términos más frecuentes, índice semanal y mapa de alertas. Filtros por problema, departamento, macrorregión y fecha, con evolución mensual por tipo y comparación entre macrorregiones.",
+    "confianza": "alta",
+    "nota": "Verificado en el Power BI (3 páginas)."
+  },
+  {
+    "id": "cmkh78h27000ml5041bxxnwa8",
+    "name": "Dashboard de Orientaciones",
+    "description": "Tablero con las orientaciones brindadas a usuarios de los servicios de saneamiento a nivel nacional, a partir de los registros de Contactek: volumen, motivos y evolución de las atenciones.",
+    "confianza": "sin verificar",
+    "nota": "ENLACE ROTO: Power BI responde 'Este contenido no está disponible'. Revisar si el informe se despublicó o cambió de URL antes de poner descripción."
+  },
+  {
+    "id": "cmp6zykr5000pic04agbhsibc",
+    "name": "Decretos asociados al recurso hídrico",
+    "description": "Tablero de los decretos supremos de estado de emergencia vinculados al recurso hídrico (lluvias intensas, Fenómeno El Niño, entre otros). Permite filtrar por año, departamento, provincia, distrito y estado del decreto, y muestra en un mapa los distritos comprendidos con su población, cobertura de agua y continuidad. Incluye una tabla nacional de cobertura y continuidad por distrito.",
+    "confianza": "alta",
+    "nota": "Verificado en el Power BI (2 páginas). Fuentes: INEI (proyecciones de población y Censo 2017)."
+  },
+  {
+    "id": "cmp707lh6000tl804o88t5fog",
+    "name": "Fichas Regionales",
+    "description": "Fichas por departamento con la evolución del acceso a la red pública de agua y alcantarillado, la continuidad y el agua segura, en población y hogares, por ámbito urbano y rural (ENAPRES). Incluye indicadores de salud (EDA, desnutrición crónica y anemia infantil, ENDES), un ranking departamental y la relación entre saneamiento y salud.",
+    "confianza": "alta",
+    "nota": "Verificado en el Power BI (5 páginas)."
+  },
+  {
+    "id": "cml1cqm6s0006l204tioctuit",
+    "name": "Formulario de Diagnostico Programa CAS 2026",
+    "description": "Formulario Survey123 para el diagnóstico inicial del servicio de agua y saneamiento en instituciones educativas (2026): identificación de la IE, características del servicio, estado de la infraestructura de agua y saneamiento, buenas y malas prácticas, e información complementaria registrada por el gestor durante la visita.",
+    "confianza": "alta",
+    "nota": "Verificado en Survey123. El título del formulario es 'Diagnóstico inicial del servicio de agua y saneamiento en las IIEE 2026'."
+  },
+  {
+    "id": "cml1cw9en000gl204lrq1rmmx",
+    "name": "Hub de Gestión de Riesgos y Afectaciones por Lluvias",
+    "description": "Plataforma centralizada de gestión de riesgos hídricos para el seguimiento, análisis y respuesta ante eventos climáticos y operativos. Reúne en un solo lugar los visores de CAMI YAKU y de la DU: emergencia de la macrorregión norte, monitoreo de lluvias y activación de quebradas, semáforo de interrupciones, zonas de emergencia, producción hídrica de las EPS e incidencias territoriales.",
+    "confianza": "alta",
+    "nota": "Verificado. La página se titula 'Gestión de Riesgos Hídricos'."
+  },
+  {
+    "id": "cmp6znjws0001ic04b4d9npzz",
+    "name": "Mapa de Grifos contra incendios en Lima",
+    "description": "Mapa de los grifos contra incendios (GCI) en Lima Metropolitana y Callao dentro del área de SEDAPAL: total de grifos, grifos inoperativos, urbanizaciones y grifos en zonas críticas, con conteo por distrito y filtros por distrito y zona crítica.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS. Misma URL que 'Mapa de Hidrantes en Lima Metropolitano': es un duplicado, conviene conservar uno solo."
+  },
+  {
+    "id": "cmkh72okk000al504sjxdhqys",
+    "name": "Mapa de Hidrantes en Lima Metropolitano",
+    "description": "Mapa de los grifos contra incendios (hidrantes) en Lima Metropolitana y Callao dentro del área de SEDAPAL: total de grifos, grifos inoperativos, urbanizaciones y grifos en zonas críticas, con conteo por distrito.",
+    "confianza": "alta",
+    "nota": "Verificado. DUPLICADO de 'Mapa de Grifos contra incendios en Lima' (misma URL)."
+  },
+  {
+    "id": "cmt1zt78f0006jv040yya26yy",
+    "name": "Mapa de Puntos Criticos - Lima Metropolitana",
+    "description": "Mapa de puntos críticos de posibles inundaciones en Lima Metropolitana: inundaciones registradas en 2026 por localidad, puntos críticos identificados y red de SEDAPAL de referencia.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS. Título interno: 'Puntos críticos de posibles inundaciones - Lima Metropolitana'."
+  },
+  {
+    "id": "cmkh7dfuc000yl504p3k2jysv",
+    "name": "Mapa de SUNASS Movil",
+    "description": "Espacios estratégicos para SUNASS Móvil: ranking nacional de sectores de abastecimiento según un indicador de priorización, ubicación de las visitas realizadas y su distribución según la criticidad del sector (crítico, no crítico, sin sector). Filtros por departamento, provincia, distrito, ODS y fecha.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS. Título interno: 'Espacios estratégicos para SUNASS Móvil'."
+  },
+  {
+    "id": "cmp6zpb3p000cic049mak2yk2",
+    "name": "Mapa de abastecimiento de insumos químicos en empresas prestadoras",
+    "description": "Mapa del abastecimiento de insumos químicos (coagulantes, desinfectantes, floculantes y otros) en las empresas prestadoras, según la información que remiten por canales formales. Clasifica cada localidad por nivel de criticidad según los días de stock (alto: menos de 15; medio: 15 a 30; bajo: más de 30) y detalla el insumo por EPS, localidad y ODS.",
+    "confianza": "alta",
+    "nota": "Verificado en el Power BI (2 páginas). Cubre 22 ODS, 126 localidades y 39 EPS."
+  },
+  {
+    "id": "cmtsrhsyu0004l504xjea3dls",
+    "name": "Mapa de abastecimiento en caso de emergencia - Lima Metropolitana",
+    "description": "Mapa de los puntos provisionales de abastecimiento fijo ante emergencias en Lima Metropolitana (hidrantes y cámaras especiales de SEDAPAL). Permite buscar una dirección para encontrar el punto más cercano y filtrar por centro de servicio y distrito.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS. Título interno: 'Puntos provisionales de abastecimiento fijo ante emergencias'."
+  },
+  {
+    "id": "cml756fym0002k004unbcogki",
+    "name": "Mapa de concentración de interrupciones",
+    "description": "Mapa resumen de las interrupciones del servicio de agua potable a nivel nacional: total de interrupciones, conexiones afectadas y horas de interrupción, por tipo y fuente de información, con las principales causas, las EPS con más interrupciones y su evolución diaria. Filtros por departamento, provincia, distrito, tipo y fecha.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS. Título interno: 'Mapa resumen de interrupciones'."
+  },
+  {
+    "id": "cmp6zquh6000gic048d92r453",
+    "name": "Mapa de interrupciones programadas",
+    "description": "Mapa nacional de las interrupciones programadas del servicio de agua potable por EPS, distrito y sector, con un semáforo según su duración (más de 7 días, menos de 7 días, menos de 2 días sin agua y zonas sin interrupciones). Filtros por departamento, provincia, distrito y fecha de corte.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS (Experience Builder)."
+  },
+  {
+    "id": "cmp6zokef0008ic04m1tzdslo",
+    "name": "Mapa sobre la continuidad del servicio de agua potable por sectores",
+    "description": "Mapa de la continuidad del servicio de agua potable por sector de abastecimiento de las empresas prestadoras, con el último dato reportado por semestre. Clasifica los sectores por nivel de continuidad (crítica, baja, moderada, alta y 24 horas) y muestra conexiones activas, continuidad promedio, porcentaje de conexiones críticas y con servicio las 24 horas, y la evolución semestral. Filtros por semestre, departamento, EPS y localidad.",
+    "confianza": "alta",
+    "nota": "Verificado en el Power BI."
+  },
+  {
+    "id": "cmq5qnfxa0005i804aq17cmvj",
+    "name": "Monitoreo Producción CAMI YAKU 2026",
+    "description": "Hoja de seguimiento de la producción de CAMI YAKU en 2026: registro de productos por trimestre (estratégicos y coyunturales), tipo, encargado, porcentaje de avance y enlace, con hojas de consolidado y monitoreo.",
+    "confianza": "alta",
+    "nota": "Verificado en Google Sheets (pestañas ESTRATEGICO, COYUNTURAL, CONSOLIDADO, MONITOREO)."
+  },
+  {
+    "id": "cmlplfp5a0004lg04ia6y6dt0",
+    "name": "Población y Brechas de Acceso",
+    "description": "Observatorio de población y brechas de acceso del Perú: animación de la población distrital, ranking de población por distrito (urbana y rural) y mapas de población, brecha de agua y brecha de alcantarillado, además de un mapa de intervenciones (Artículo CFE).",
+    "confianza": "alta",
+    "nota": "Verificado en shinyapps.io. La app tarda unos 20-30 segundos en cargar."
+  },
+  {
+    "id": "cmllf4fcd0005l404aqr21cql",
+    "name": "Yakunectados",
+    "description": "Plataforma de búsqueda de información georreferenciada de Yakunectados: registros de contactos con usuarios a nivel nacional y mapa de aliados (municipalidades, organizaciones sociales, entidades públicas, instituciones educativas, medios de comunicación, salud y otros), con filtros por departamento, provincia, distrito, sector y fecha.",
+    "confianza": "alta",
+    "nota": "Verificado en GeoSUNASS. Muestra datos personales (nombres y celulares): mantener la visibilidad restringida a CAMI_YAKU. La cobertura es nacional, no solo Lima (revisar la etiqueta Lima)."
+  }
+]

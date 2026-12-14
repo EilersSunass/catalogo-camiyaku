@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cmrp11vdp0007l804ccsoe4xb",
+    "name": "CARTOGRAMA DE CONTINUIDAD",
+    "topic": "Continuidad",
+    "quitarTags": ["SEDAPAL"]
+  },
+  {
+    "id": "cmllf4fcd0005l404aqr21cql",
+    "name": "Yakunectados",
+    "quitarTags": ["Lima"]
+  }
+]
